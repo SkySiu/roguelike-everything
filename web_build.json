@@ -1,0 +1,78 @@
+{
+ "session": 486,
+ "title": "Draw order: Bluffing Bean's dealer button lies under the chips; Parry...",
+ "built": "2026-12-05T11:59:11Z",
+ "boot": "e27c52e2ad118fa5a3c506e40f93af92",
+ "boot_bytes": 891384,
+ "boot_gz_bytes": 800068,
+ "bake": "cd79b901141afc694df0cdebcfd1d818",
+ "bake_bytes": 18985532,
+ "bake_gz_bytes": 17311593,
+ "music": {
+  "bluffing_bean": {
+   "sig": "be8dff5e9fee35f21a76370c87b34c1c",
+   "bytes": 647742,
+   "gz_bytes": 456864
+  },
+  "bursting_top": {
+   "sig": "0ef1ae0e487cd71364151e1abe01d39d",
+   "bytes": 721290,
+   "gz_bytes": 590211
+  },
+  "clawing_teddy": {
+   "sig": "f8d4a09656614fd126e2dff983638d8e",
+   "bytes": 696212,
+   "gz_bytes": 94889
+  },
+  "climbing_pistol": {
+   "sig": "0e6995d3aad882b0fb4bf679f9f62a97",
+   "bytes": 1080748,
+   "gz_bytes": 697342
+  },
+  "counting_zoo": {
+   "sig": "1cc50ce0f2456ba780acba04edec8ada",
+   "bytes": 3543056,
+   "gz_bytes": 2642011
+  },
+  "dancing_lion": {
+   "sig": "abf5c9709aaa9ee51aaedba275191a0e",
+   "bytes": 13959764,
+   "gz_bytes": 8949791
+  },
+  "dodging_rocket": {
+   "sig": "ae52aecd187ac399e2feecee5ef679d4",
+   "bytes": 538298,
+   "gz_bytes": 409723
+  },
+  "drifting_tofu": {
+   "sig": "e8b94e5cc53bba0bd72aab8c398f95d0",
+   "bytes": 4811646,
+   "gz_bytes": 3720698
+  },
+  "menu": {
+   "sig": "58ed6b0734b937e583f5fb73064c8deb",
+   "bytes": 9878830,
+   "gz_bytes": 7502815
+  },
+  "parry_samurai": {
+   "sig": "2bf12c0b80dbdd9252b6a2a5c365e550",
+   "bytes": 6520450,
+   "gz_bytes": 3230026
+  },
+  "puzzling_pawn": {
+   "sig": "780dc0397656d338b10e44adea96bd24",
+   "bytes": 2543178,
+   "gz_bytes": 1161960
+  },
+  "shared": {
+   "sig": "eeb62528c96c6aac12b9807654f5d342",
+   "bytes": 15214444,
+   "gz_bytes": 9711410
+  },
+  "smashing_shuttle": {
+   "sig": "9769fd1528663c634ef995794ffef185",
+   "bytes": 101518,
+   "gz_bytes": 75319
+  }
+ }
+}
